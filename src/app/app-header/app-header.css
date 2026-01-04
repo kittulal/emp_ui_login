@@ -1,0 +1,11 @@
+.site-header{
+  position:sticky;
+  top:0;
+  backdrop-filter: blur(10px);
+  background: linear-gradient(180deg, rgba(17,24,39,.85), rgba(17,24,39,.65));
+  border-bottom:1px solid var(--border);
+  z-index:10;
+  color: aliceblue;
+  text-align: left;
+  padding: 10px 20px;
+}
