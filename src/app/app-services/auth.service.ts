@@ -6,10 +6,12 @@ import { Injectable } from '@angular/core';
 export class AuthService {
   private token: string | null = null;
   private username: string | null = null;
+  private roles: string[] = [];
 
-  setAuth(token: string, username: string) {
-    this.token = token;
-    this.username = username;
+  setAuth(response: any) {
+    this.token = response.token;
+    this.username = response.username;
+    this.roles = response.roles;
   }
 
   getToken(): string | null {
@@ -23,5 +25,10 @@ export class AuthService {
   clearAuth() {
     this.token = null;
     this.username = null;
+    this.roles = [];
+  }
+
+  getRoles(): string[] {
+    return this.roles;
   }
 }
